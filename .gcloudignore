@@ -1,0 +1,17 @@
+# .gcloudignore
+
+# Ignora tudo por padrão.
+ *
+
+ # Para incluir um arquivo dentro de uma pasta ignorada (como 'target'),
+ # você precisa primeiro "des-ignorar" a pasta e depois incluir o arquivo.
+
+ # 1. Inclui o Dockerfile.
+ !Dockerfile
+
+ # 2. Inclui a pasta 'target' para que possamos olhar dentro dela.
+     !target/
+
+     # 3. Ignora todos os outros arquivos dentro de 'target', EXCETO o nosso JAR.
+     target/*
+     !target/api-Mercato-1.0-SNAPSHOT.jar
